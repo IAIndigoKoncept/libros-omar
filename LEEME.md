@@ -36,7 +36,7 @@ Para probarla en local: `npx serve .` y abre la dirección que te indique.
 
 1. **Afiliación.** Ya está: los 100 libros llevan el enlace de Omar (`https://www.amazon.es/dp/ASIN?tag=omargomezgil-21`), el botón lleva `rel="sponsored nofollow noopener"` y el aviso de Amazon sale en el pie. Si algún enlace no lleva `tag=`, la web se lo añade sola con `amazonTag`.
 2. **Revisión de Omar.** Omar tiene que ver la URL antes de publicar: quitar los libros que no ha leído y validar los textos.
-3. **Imagen al compartir.** En `index.html`, cambia `og:image` por la URL completa cuando tengáis el dominio (p. ej. `https://libros.omargomezgil.com/img/compartir.jpg`). WhatsApp y LinkedIn no leen rutas relativas.
+3. **Dirección.** Está publicada en `https://libros-omar.vercel.app` (Vercel `ia-1502`, repositorio `IAIndigoKoncept/libros-omar`). Cada cambio que se suba a GitHub se publica solo. Si se le pone un dominio propio, cambia `og:url`, `og:image` y `canonical` en `index.html`.
 4. **Sesión Punto de Cambio.** Cuando exista la página de reserva, pon el enlace en `enlaceSesion`: aparecerá en el bloque del libro de Omar y debajo de cada recomendación de «¿Por dónde empiezo?».
 5. **Textos.** «Por qué te lo recomiendo» es el texto de Omar. «De qué va», la introducción y las frases de «¿Por dónde empiezo?» hay que validarlas con él.
 
