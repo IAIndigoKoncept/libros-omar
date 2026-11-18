@@ -1,5 +1,5 @@
 /* ============================================================
-   100 libros · Omar Gómez Gil
+   Más de 100 libros · Omar Gómez Gil
    Pinta la página a partir de js/libros.js. No hace falta tocar
    este archivo para cambiar libros, textos, tipos o enlaces.
    ============================================================ */
@@ -94,10 +94,7 @@
     if (url) { a.href = url; a.hidden = false; }
     else if (a.getAttribute("data-enlace") === "sesion") a.hidden = true;
   });
-  if ((A.amazonTag || "").trim()) $("#aviso-afiliado").hidden = false;
   $("#num-libros").textContent = TOTAL;
-  $("#num-titulo").textContent = TOTAL;
-  if (TOTAL !== 100) document.title = document.title.replace(/^100 /, TOTAL + " ");
   $("#num-tipos").textContent = TIPOS.length;
   $("#num-total").textContent = TOTAL;
 
@@ -575,7 +572,7 @@
     ld.textContent = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "ItemList",
-      name: "100 libros que te recomiendo · Omar Gómez Gil",
+      name: "Más de 100 libros que te recomiendo · Omar Gómez Gil",
       itemListOrder: "https://schema.org/ItemListOrderAscending",
       numberOfItems: TOTAL,
       itemListElement: LIBROS.map(function (l) {

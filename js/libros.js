@@ -172,6 +172,8 @@ window.CAMINOS = {
    porQue    → por qué lo recomienda Omar (texto de Omar)
    asin      → código de Amazon del libro
    enlace    → enlace de afiliado: https://www.amazon.es/dp/ASIN?tag=omargomezgil-21
+   portada   → imagen en img/portadas (de Open Library). Si no hay,
+               se ve la tarjeta de texto de su categoría.
    Para quitar un libro, borra su bloque entero. Para cambiar
    el orden, muévelo. El puesto sale del orden de la lista.
    ============================================================ */
@@ -187,6 +189,7 @@ window.LIBROS = [
     porQue: "El libro que más me ha ordenado por dentro. Léelo despacio, un capítulo al día; Proverbios y Eclesiastés son el mejor manual de empresa y de vida que conozco.",
     asin: "8433030477",
     enlace: "https://www.amazon.es/dp/8433030477?tag=omargomezgil-21",
+    portada: "img/portadas/8433030477.webp",
   },
   {
     titulo: "El poder del ahora",
@@ -199,6 +202,7 @@ window.LIBROS = [
     porQue: "Para cuando vives con la cabeza en lo que salió mal ayer o en lo que puede salir mal mañana. Te enseña a separarte de tus pensamientos y a volver al presente.",
     asin: "8484452069",
     enlace: "https://www.amazon.es/dp/8484452069?tag=omargomezgil-21",
+    portada: "img/portadas/8484452069.webp",
   },
   {
     titulo: "Un nuevo mundo, ahora (Una nueva Tierra)",
@@ -211,6 +215,7 @@ window.LIBROS = [
     porQue: "La continuación natural de El poder del ahora. Va de cómo el ego se mete en el trabajo, en la pareja y en tu forma de compararte con los demás.",
     asin: "848346411X",
     enlace: "https://www.amazon.es/dp/848346411X?tag=omargomezgil-21",
+    portada: "img/portadas/848346411X.webp",
   },
   {
     titulo: "Meditaciones",
@@ -223,6 +228,7 @@ window.LIBROS = [
     porQue: "El diario de un emperador que se escribía a sí mismo para no perder el norte. Ábrelo por cualquier página cuando tengas un día torcido.",
     asin: "8424938968",
     enlace: "https://www.amazon.es/dp/8424938968?tag=omargomezgil-21",
+    portada: "img/portadas/8424938968.webp",
   },
   {
     titulo: "Las 48 leyes del poder",
@@ -235,6 +241,7 @@ window.LIBROS = [
     porQue: "No es para aplicarlo todo, es para que nadie te la cuele. Si diriges equipos o negocias, te ahorra muchos golpes.",
     asin: "8467039051",
     enlace: "https://www.amazon.es/dp/8467039051?tag=omargomezgil-21",
+    portada: "img/portadas/8467039051.webp",
   },
   {
     titulo: "Maestría",
@@ -259,6 +266,7 @@ window.LIBROS = [
     porQue: "Estrategia militar llevada a la empresa y a la vida. Para leer a trozos cuando tengas un conflicto o una competencia que resolver.",
     asin: "8467073071",
     enlace: "https://www.amazon.es/dp/8467073071?tag=omargomezgil-21",
+    portada: "img/portadas/8467073071.webp",
   },
   {
     titulo: "Ofertas de $100M ($100M Offers)",
@@ -307,6 +315,7 @@ window.LIBROS = [
     porQue: "Un psiquiatra que sobrevivió a Auschwitz y explica por qué tener un porqué te sostiene. Corto y de los que se releen.",
     asin: "8425432022",
     enlace: "https://www.amazon.es/dp/8425432022?tag=omargomezgil-21",
+    portada: "img/portadas/8425432022.webp",
   },
   {
     titulo: "Ikigai: los secretos de Japón para una vida larga y feliz",
@@ -319,6 +328,7 @@ window.LIBROS = [
     porQue: "La puerta de entrada al ikigai: qué te mueve, en qué eres bueno y cómo lo juntas con lo que el mundo necesita. Se lee en una tarde.",
     asin: "8418714077",
     enlace: "https://www.amazon.es/dp/8418714077?tag=omargomezgil-21",
+    portada: "img/portadas/8418714077.webp",
   },
   {
     titulo: "El método Ikigai",
@@ -331,6 +341,7 @@ window.LIBROS = [
     porQue: "La parte práctica del anterior, con ejercicios para encontrar tu propósito. Para cuando ya te convence la idea y quieres aplicarla.",
     asin: "8403524218",
     enlace: "https://www.amazon.es/dp/8403524218?tag=omargomezgil-21",
+    portada: "img/portadas/8403524218.webp",
   },
   {
     titulo: "Empieza con el porqué",
@@ -343,6 +354,7 @@ window.LIBROS = [
     porQue: "Si tu marca o tu equipo explican qué hacen y no por qué lo hacen, empieza aquí. Básico para comunicar y para liderar.",
     asin: "B07CMGG92F",
     enlace: "https://www.amazon.es/dp/B07CMGG92F?tag=omargomezgil-21",
+    portada: "img/portadas/B07CMGG92F.webp",
   },
   {
     titulo: "El alquimista",
@@ -355,6 +367,7 @@ window.LIBROS = [
     porQue: "Una fábula sobre perseguir lo que de verdad quieres. Ideal para regalar a alguien que está dudando si dar el salto.",
     asin: "8408253107",
     enlace: "https://www.amazon.es/dp/8408253107?tag=omargomezgil-21",
+    portada: "img/portadas/8408253107.webp",
   },
   {
     titulo: "El elemento",
@@ -379,6 +392,7 @@ window.LIBROS = [
     porQue: "Cartas breves sobre el tiempo, el miedo y el dinero escritas hace 2.000 años que siguen sirviendo hoy. Una por noche.",
     asin: "8434435136",
     enlace: "https://www.amazon.es/dp/8434435136?tag=omargomezgil-21",
+    portada: "img/portadas/8434435136.webp",
   },
   {
     titulo: "Manual de vida (Enquiridión)",
@@ -403,6 +417,7 @@ window.LIBROS = [
     porQue: "Para cuando algo se tuerce en el negocio. Te da la forma de convertir el problema en el siguiente paso.",
     asin: "8418053348",
     enlace: "https://www.amazon.es/dp/8418053348?tag=omargomezgil-21",
+    portada: "img/portadas/8418053348.webp",
   },
   {
     titulo: "El ego es el enemigo",
@@ -415,6 +430,7 @@ window.LIBROS = [
     porQue: "Lectura obligada cuando las cosas te van bien, que es cuando el ego más daño hace.",
     asin: "8418053690",
     enlace: "https://www.amazon.es/dp/8418053690?tag=omargomezgil-21",
+    portada: "img/portadas/8418053690.webp",
   },
   {
     titulo: "Extreme Ownership (Responsabilidad extrema)",
@@ -427,6 +443,7 @@ window.LIBROS = [
     porQue: "Dos Navy SEAL explican que el líder es responsable de todo lo que pasa en su equipo. Sin excusas. Para mandos y fundadores.",
     asin: "1250183863",
     enlace: "https://www.amazon.es/dp/1250183863?tag=omargomezgil-21",
+    portada: "img/portadas/1250183863.webp",
   },
   {
     titulo: "No me puedes lastimar (Nada puede lastimarte)",
@@ -439,6 +456,7 @@ window.LIBROS = [
     porQue: "Disciplina en estado puro. Para cuando te estás contando que no puedes.",
     asin: "1544529120",
     enlace: "https://www.amazon.es/dp/1544529120?tag=omargomezgil-21",
+    portada: "img/portadas/1544529120.webp",
   },
   {
     titulo: "Hábitos atómicos",
@@ -451,6 +469,7 @@ window.LIBROS = [
     porQue: "El libro de hábitos más práctico que hay. Si solo vas a leer uno de esta lista para cambiar tu día a día, que sea este.",
     asin: "8418118032",
     enlace: "https://www.amazon.es/dp/8418118032?tag=omargomezgil-21",
+    portada: "img/portadas/8418118032.webp",
   },
   {
     titulo: "El poder de los hábitos",
@@ -463,6 +482,7 @@ window.LIBROS = [
     porQue: "Cómo funciona un hábito por dentro (señal, rutina y recompensa) y cómo cambiarlo. Buen complemento de Hábitos atómicos.",
     asin: "8417664130",
     enlace: "https://www.amazon.es/dp/8417664130?tag=omargomezgil-21",
+    portada: "img/portadas/8417664130.webp",
   },
   {
     titulo: "Céntrate (Deep Work)",
@@ -475,6 +495,7 @@ window.LIBROS = [
     porQue: "Para recuperar la capacidad de concentrarte en una sola cosa. Imprescindible si trabajas con el móvil al lado.",
     asin: "8411000516",
     enlace: "https://www.amazon.es/dp/8411000516?tag=omargomezgil-21",
+    portada: "img/portadas/8411000516.webp",
   },
   {
     titulo: "Esencialismo",
@@ -499,6 +520,7 @@ window.LIBROS = [
     porQue: "Un clásico que sigue igual de vigente. Te da un sistema para organizar tu vida por principios, no por urgencias.",
     asin: "844934106X",
     enlace: "https://www.amazon.es/dp/844934106X?tag=omargomezgil-21",
+    portada: "img/portadas/844934106X.webp",
   },
   {
     titulo: "Mindset: la actitud del éxito",
@@ -511,6 +533,7 @@ window.LIBROS = [
     porQue: "La diferencia entre creer que tu talento es fijo o que se entrena. Cambia cómo te hablas y cómo hablas a tus hijos.",
     asin: "8416579164",
     enlace: "https://www.amazon.es/dp/8416579164?tag=omargomezgil-21",
+    portada: "img/portadas/8416579164.webp",
   },
   {
     titulo: "Cómo ganar amigos e influir sobre las personas",
@@ -523,6 +546,7 @@ window.LIBROS = [
     porQue: "El manual de trato humano de toda la vida. Si vendes, lideras o simplemente tratas con gente, léelo.",
     asin: "8423440028",
     enlace: "https://www.amazon.es/dp/8423440028?tag=omargomezgil-21",
+    portada: "img/portadas/8423440028.webp",
   },
   {
     titulo: "Padre rico, padre pobre",
@@ -535,6 +559,7 @@ window.LIBROS = [
     porQue: "El primer libro de dinero que recomiendo a quien nunca ha leído de dinero. Activos, pasivos y por qué el sueldo no basta.",
     asin: "8466373004",
     enlace: "https://www.amazon.es/dp/8466373004?tag=omargomezgil-21",
+    portada: "img/portadas/8466373004.webp",
   },
   {
     titulo: "El hombre más rico de Babilonia",
@@ -547,6 +572,7 @@ window.LIBROS = [
     porQue: "Finanzas personales contadas como parábolas. Págate primero a ti: lo entiende cualquiera, también un adolescente.",
     asin: "8491115706",
     enlace: "https://www.amazon.es/dp/8491115706?tag=omargomezgil-21",
+    portada: "img/portadas/8491115706.webp",
   },
   {
     titulo: "De cero a uno",
@@ -559,6 +585,7 @@ window.LIBROS = [
     porQue: "Para emprendedores que quieren crear algo nuevo y no copiar lo que ya existe. Corto y con ideas que incomodan.",
     asin: "8498753538",
     enlace: "https://www.amazon.es/dp/8498753538?tag=omargomezgil-21",
+    portada: "img/portadas/8498753538.webp",
   },
   {
     titulo: "El mito del emprendedor",
@@ -571,6 +598,7 @@ window.LIBROS = [
     porQue: "Si tu negocio depende de ti para todo, este libro es para ti. Trabaja en tu empresa, no solo dentro de ella.",
     asin: "8449303656",
     enlace: "https://www.amazon.es/dp/8449303656?tag=omargomezgil-21",
+    portada: "img/portadas/8449303656.webp",
   },
   {
     titulo: "La meta",
@@ -583,6 +611,7 @@ window.LIBROS = [
     porQue: "Una novela sobre una fábrica que explica cómo encontrar el cuello de botella de cualquier negocio. Se lee como ficción y se aplica el lunes.",
     asin: "847978718X",
     enlace: "https://www.amazon.es/dp/847978718X?tag=omargomezgil-21",
+    portada: "img/portadas/847978718X.webp",
   },
   {
     titulo: "Influencia",
@@ -595,6 +624,7 @@ window.LIBROS = [
     porQue: "Los principios de persuasión que usamos todos sin darnos cuenta. Básico para marketing, ventas y para que no te manipulen.",
     asin: "849139690X",
     enlace: "https://www.amazon.es/dp/849139690X?tag=omargomezgil-21",
+    portada: "img/portadas/849139690X.webp",
   },
   {
     titulo: "StoryBrand 2.0 (Cómo construir una StoryBrand)",
@@ -619,6 +649,7 @@ window.LIBROS = [
     porQue: "Ser seguro es ser invisible. Para marcas que se parecen demasiado a su competencia.",
     asin: "8498750040",
     enlace: "https://www.amazon.es/dp/8498750040?tag=omargomezgil-21",
+    portada: "img/portadas/8498750040.webp",
   },
   {
     titulo: "Empresas que sobresalen (Good to Great)",
@@ -631,6 +662,7 @@ window.LIBROS = [
     porQue: "Qué separa a una empresa buena de una excelente, con datos de años. Para quien quiere construir algo que dure.",
     asin: "8417963170",
     enlace: "https://www.amazon.es/dp/8417963170?tag=omargomezgil-21",
+    portada: "img/portadas/8417963170.webp",
   },
   {
     titulo: "Piense y hágase rico",
@@ -643,6 +675,7 @@ window.LIBROS = [
     porQue: "El clásico del deseo definido y la persistencia. Viejo, sí, pero muchos de los libros de esta lista beben de él.",
     asin: "8497778219",
     enlace: "https://www.amazon.es/dp/8497778219?tag=omargomezgil-21",
+    portada: "img/portadas/8497778219.webp",
   },
   {
     titulo: "El monje que vendió su Ferrari",
@@ -655,6 +688,7 @@ window.LIBROS = [
     porQue: "Una fábula fácil para empezar a leer desarrollo personal. Buen primer libro para alguien que no lee.",
     asin: "8499087124",
     enlace: "https://www.amazon.es/dp/8499087124?tag=omargomezgil-21",
+    portada: "img/portadas/8499087124.webp",
   },
   {
     titulo: "El club de las 5 de la mañana",
@@ -667,6 +701,7 @@ window.LIBROS = [
     porQue: "Para diseñar tu mañana y ganar la primera hora del día antes de que te la ganen los demás.",
     asin: "846635347X",
     enlace: "https://www.amazon.es/dp/846635347X?tag=omargomezgil-21",
+    portada: "img/portadas/846635347X.webp",
   },
   {
     titulo: "Controle su destino (Despertando al gigante interior)",
@@ -679,6 +714,7 @@ window.LIBROS = [
     porQue: "Las decisiones que tomas cada día moldean tu vida. Intenso y lleno de ejercicios.",
     asin: "8499084974",
     enlace: "https://www.amazon.es/dp/8499084974?tag=omargomezgil-21",
+    portada: "img/portadas/8499084974.webp",
   },
   {
     titulo: "Los cuatro acuerdos",
@@ -691,6 +727,7 @@ window.LIBROS = [
     porQue: "Cuatro reglas sencillas que te quitan mucho peso: no te tomes nada personal es la que más me sirve.",
     asin: "847953253X",
     enlace: "https://www.amazon.es/dp/847953253X?tag=omargomezgil-21",
+    portada: "img/portadas/847953253X.webp",
   },
   {
     titulo: "Despierta",
@@ -703,6 +740,7 @@ window.LIBROS = [
     porQue: "Un jesuita que te sacude las ideas que das por buenas. Breve y directo.",
     asin: "8484453537",
     enlace: "https://www.amazon.es/dp/8484453537?tag=omargomezgil-21",
+    portada: "img/portadas/8484453537.webp",
   },
   {
     titulo: "Mero cristianismo",
@@ -715,6 +753,7 @@ window.LIBROS = [
     porQue: "La fe explicada con lógica por un profesor de Oxford que fue ateo. Para creyentes y para quien tiene preguntas.",
     asin: "0061140015",
     enlace: "https://www.amazon.es/dp/0061140015?tag=omargomezgil-21",
+    portada: "img/portadas/0061140015.webp",
   },
   {
     titulo: "Los cinco lenguajes del amor",
@@ -727,6 +766,7 @@ window.LIBROS = [
     porQue: "Para entender cómo recibe el cariño tu pareja (y tus hijos). Muy útil en épocas de mucho trabajo.",
     asin: "0789923734",
     enlace: "https://www.amazon.es/dp/0789923734?tag=omargomezgil-21",
+    portada: "img/portadas/0789923734.webp",
   },
   {
     titulo: "El cerebro del niño",
@@ -739,6 +779,7 @@ window.LIBROS = [
     porQue: "Cómo funciona la cabeza de tus hijos y qué hacer en las rabietas. Práctico, con ejemplos.",
     asin: "8484287149",
     enlace: "https://www.amazon.es/dp/8484287149?tag=omargomezgil-21",
+    portada: "img/portadas/8484287149.webp",
   },
   {
     titulo: "Disciplina sin lágrimas",
@@ -763,6 +804,7 @@ window.LIBROS = [
     porQue: "Frases concretas para hablar con tus hijos y que te escuchen. De los más útiles en casa.",
     asin: "8497991265",
     enlace: "https://www.amazon.es/dp/8497991265?tag=omargomezgil-21",
+    portada: "img/portadas/8497991265.webp",
   },
   {
     titulo: "Padres y madres conscientes (Padres conscientes)",
@@ -787,6 +829,7 @@ window.LIBROS = [
     porQue: "Automatizar, delegar y eliminar. No lo tomes al pie de la letra; quédate con la forma de pensar.",
     asin: "8490567476",
     enlace: "https://www.amazon.es/dp/8490567476?tag=omargomezgil-21",
+    portada: "img/portadas/8490567476.webp",
   },
   {
     titulo: "El método Lean Startup",
@@ -799,6 +842,7 @@ window.LIBROS = [
     porQue: "Construir, medir, aprender. Antes de invertir en una idea, valida que alguien la quiere.",
     asin: "842340949X",
     enlace: "https://www.amazon.es/dp/842340949X?tag=omargomezgil-21",
+    portada: "img/portadas/842340949X.webp",
   },
   {
     titulo: "Pensar rápido, pensar despacio",
@@ -811,6 +855,7 @@ window.LIBROS = [
     porQue: "Un Nobel explica los dos sistemas con los que decides. Denso, pero cambia cómo ves tus propias decisiones.",
     asin: "8490322503",
     enlace: "https://www.amazon.es/dp/8490322503?tag=omargomezgil-21",
+    portada: "img/portadas/8490322503.webp",
   },
   {
     titulo: "Sapiens",
@@ -823,6 +868,7 @@ window.LIBROS = [
     porQue: "La historia de la humanidad en un libro. Te da perspectiva sobre por qué funcionamos como funcionamos.",
     asin: "8499926223",
     enlace: "https://www.amazon.es/dp/8499926223?tag=omargomezgil-21",
+    portada: "img/portadas/8499926223.webp",
   },
   {
     titulo: "El arte de la guerra",
@@ -835,6 +881,7 @@ window.LIBROS = [
     porQue: "Ganar sin combatir. Corto, para releer antes de una negociación difícil.",
     asin: "8494709208",
     enlace: "https://www.amazon.es/dp/8494709208?tag=omargomezgil-21",
+    portada: "img/portadas/8494709208.webp",
   },
   {
     titulo: "La psicología del dinero",
@@ -847,6 +894,7 @@ window.LIBROS = [
     porQue: "El dinero es conducta, no matemáticas. El mejor libro de finanzas para gente que no quiere leer de finanzas.",
     asin: "8408268139",
     enlace: "https://www.amazon.es/dp/8408268139?tag=omargomezgil-21",
+    portada: "img/portadas/8408268139.webp",
   },
   {
     titulo: "El inversor inteligente",
@@ -859,6 +907,7 @@ window.LIBROS = [
     porQue: "La biblia de la inversión en valor. Para cuando ya quieres invertir en serio, no para empezar.",
     asin: "8423439348",
     enlace: "https://www.amazon.es/dp/8423439348?tag=omargomezgil-21",
+    portada: "img/portadas/8423439348.webp",
   },
   {
     titulo: "Antifrágil",
@@ -871,6 +920,7 @@ window.LIBROS = [
     porQue: "Cómo construir una vida y un negocio que mejoren con el caos. Exigente y muy recomendable.",
     asin: "844934185X",
     enlace: "https://www.amazon.es/dp/844934185X?tag=omargomezgil-21",
+    portada: "img/portadas/844934185X.webp",
   },
   {
     titulo: "Nunca te pares (Shoe Dog)",
@@ -883,6 +933,7 @@ window.LIBROS = [
     porQue: "La historia de Nike contada por su fundador, con todas las veces que estuvo a punto de quebrar. Para emprendedores que creen que a los demás les fue fácil.",
     asin: "8416029776",
     enlace: "https://www.amazon.es/dp/8416029776?tag=omargomezgil-21",
+    portada: "img/portadas/8416029776.webp",
   },
   {
     titulo: "Steve Jobs",
@@ -895,6 +946,7 @@ window.LIBROS = [
     porQue: "La biografía de Jobs, con lo bueno y lo malo. Para entender producto, obsesión y liderazgo.",
     asin: "8499897312",
     enlace: "https://www.amazon.es/dp/8499897312?tag=omargomezgil-21",
+    portada: "img/portadas/8499897312.webp",
   },
   {
     titulo: "Conversaciones cruciales",
@@ -907,6 +959,7 @@ window.LIBROS = [
     porQue: "Para las conversaciones que llevas semanas evitando con un socio, un empleado o tu pareja.",
     asin: "B01EX1TZQG",
     enlace: "https://www.amazon.es/dp/B01EX1TZQG?tag=omargomezgil-21",
+    portada: "img/portadas/B01EX1TZQG.webp",
   },
   {
     titulo: "Las cinco disfunciones de un equipo",
@@ -919,6 +972,7 @@ window.LIBROS = [
     porQue: "Una fábula sobre por qué fallan los equipos directivos. Sin confianza no hay nada.",
     asin: "8416997640",
     enlace: "https://www.amazon.es/dp/8416997640?tag=omargomezgil-21",
+    portada: "img/portadas/8416997640.webp",
   },
   {
     titulo: "La caja (Liderazgo y autoengaño)",
@@ -931,6 +985,7 @@ window.LIBROS = [
     porQue: "Cómo nos justificamos y culpamos a otros sin darnos cuenta. Te pilla en tus propias excusas.",
     asin: "8495787059",
     enlace: "https://www.amazon.es/dp/8495787059?tag=omargomezgil-21",
+    portada: "img/portadas/8495787059.webp",
   },
   {
     titulo: "Tus zonas erróneas",
@@ -943,6 +998,7 @@ window.LIBROS = [
     porQue: "Un clásico para soltar la culpa y la preocupación que no sirven para nada.",
     asin: "8499085520",
     enlace: "https://www.amazon.es/dp/8499085520?tag=omargomezgil-21",
+    portada: "img/portadas/8499085520.webp",
   },
   {
     titulo: "Reinicia (Rework)",
@@ -955,6 +1011,7 @@ window.LIBROS = [
     porQue: "Menos planes y más ejecución. Capítulos de dos páginas que se leen en el metro.",
     asin: "8492452587",
     enlace: "https://www.amazon.es/dp/8492452587?tag=omargomezgil-21",
+    portada: "img/portadas/8492452587.webp",
   },
   {
     titulo: "Organízate con eficacia",
@@ -967,6 +1024,7 @@ window.LIBROS = [
     porQue: "El método GTD para sacar las tareas de tu cabeza y meterlas en un sistema. Para cuando sientes que se te olvidan cosas.",
     asin: "8416997861",
     enlace: "https://www.amazon.es/dp/8416997861?tag=omargomezgil-21",
+    portada: "img/portadas/8416997861.webp",
   },
   {
     titulo: "Las 21 leyes irrefutables del liderazgo",
@@ -979,6 +1037,7 @@ window.LIBROS = [
     porQue: "El liderazgo es influencia. Leyes cortas y claras para revisar cómo diriges.",
     asin: "1602550271",
     enlace: "https://www.amazon.es/dp/1602550271?tag=omargomezgil-21",
+    portada: "img/portadas/1602550271.webp",
   },
   {
     titulo: "Comunicación no violenta",
@@ -991,6 +1050,7 @@ window.LIBROS = [
     porQue: "Observar, sentir, necesitar y pedir. Sirve igual en casa que en una reunión tensa.",
     asin: "8415053665",
     enlace: "https://www.amazon.es/dp/8415053665?tag=omargomezgil-21",
+    portada: "img/portadas/8415053665.webp",
   },
   {
     titulo: "El arte de amar",
@@ -1003,6 +1063,7 @@ window.LIBROS = [
     porQue: "Amar se aprende como cualquier arte. Para pensar en tu relación de pareja con calma.",
     asin: "8449331897",
     enlace: "https://www.amazon.es/dp/8449331897?tag=omargomezgil-21",
+    portada: "img/portadas/8449331897.webp",
   },
   {
     titulo: "Siddhartha",
@@ -1015,6 +1076,7 @@ window.LIBROS = [
     porQue: "Una novela corta sobre buscar tu propio camino. La sabiduría se vive, no se copia.",
     asin: "8499899854",
     enlace: "https://www.amazon.es/dp/8499899854?tag=omargomezgil-21",
+    portada: "img/portadas/8499899854.webp",
   },
   {
     titulo: "El profeta",
@@ -1027,6 +1089,7 @@ window.LIBROS = [
     porQue: "Prosa poética sobre el amor, el trabajo y los hijos. Para leer en voz alta.",
     asin: "8497775430",
     enlace: "https://www.amazon.es/dp/8497775430?tag=omargomezgil-21",
+    portada: "img/portadas/8497775430.webp",
   },
   {
     titulo: "Confesiones",
@@ -1039,6 +1102,7 @@ window.LIBROS = [
     porQue: "La autobiografía espiritual más influyente de la historia. Un hombre honesto con sus contradicciones.",
     asin: "8424941306",
     enlace: "https://www.amazon.es/dp/8424941306?tag=omargomezgil-21",
+    portada: "img/portadas/8424941306.webp",
   },
   {
     titulo: "Imitación de Cristo",
@@ -1051,6 +1115,7 @@ window.LIBROS = [
     porQue: "Capítulos breves para la oración diaria. Un clásico que se lee a sorbos.",
     asin: "848580399X",
     enlace: "https://www.amazon.es/dp/848580399X?tag=omargomezgil-21",
+    portada: "img/portadas/848580399X.webp",
   },
   {
     titulo: "Una vida con propósito",
@@ -1063,6 +1128,7 @@ window.LIBROS = [
     porQue: "40 días para preguntarte para qué estás aquí. Propósito desde la fe.",
     asin: "841721691X",
     enlace: "https://www.amazon.es/dp/841721691X?tag=omargomezgil-21",
+    portada: "img/portadas/841721691X.webp",
   },
   {
     titulo: "Cartas del diablo a su sobrino",
@@ -1075,6 +1141,7 @@ window.LIBROS = [
     porQue: "La tentación contada desde el otro lado, con mucho humor. Para ver tus propias trampas.",
     asin: "8432147354",
     enlace: "https://www.amazon.es/dp/8432147354?tag=omargomezgil-21",
+    portada: "img/portadas/8432147354.webp",
   },
   {
     titulo: "Sobre la brevedad de la vida",
@@ -1087,6 +1154,7 @@ window.LIBROS = [
     porQue: "La vida no es corta: la desperdiciamos. 50 páginas que te cambian la agenda.",
     asin: "8415689640",
     enlace: "https://www.amazon.es/dp/8415689640?tag=omargomezgil-21",
+    portada: "img/portadas/8415689640.webp",
   },
   {
     titulo: "Diario para estoicos",
@@ -1111,6 +1179,7 @@ window.LIBROS = [
     porQue: "Un manual de bolsillo para levantarte cuando no te apetece. La disciplina te da libertad.",
     asin: "1250156947",
     enlace: "https://www.amazon.es/dp/1250156947?tag=omargomezgil-21",
+    portada: "img/portadas/1250156947.webp",
   },
   {
     titulo: "El sutil arte de que (casi todo) te importe una mierda",
@@ -1123,6 +1192,7 @@ window.LIBROS = [
     porQue: "Para dejar de preocuparte por lo que no importa y elegir bien tus batallas. Directo y con humor.",
     asin: "8491392289",
     enlace: "https://www.amazon.es/dp/8491392289?tag=omargomezgil-21",
+    portada: "img/portadas/8491392289.webp",
   },
   {
     titulo: "Grit",
@@ -1135,6 +1205,7 @@ window.LIBROS = [
     porQue: "La pasión y la perseverancia pesan más que el talento. Con datos detrás.",
     asin: "841662268X",
     enlace: "https://www.amazon.es/dp/841662268X?tag=omargomezgil-21",
+    portada: "img/portadas/841662268X.webp",
   },
   {
     titulo: "Los secretos de la mente millonaria",
@@ -1147,6 +1218,7 @@ window.LIBROS = [
     porQue: "Tu relación con el dinero viene de lo que oíste de pequeño. Para revisar tus creencias sobre el dinero.",
     asin: "8478086080",
     enlace: "https://www.amazon.es/dp/8478086080?tag=omargomezgil-21",
+    portada: "img/portadas/8478086080.webp",
   },
   {
     titulo: "Vender es humano",
@@ -1159,6 +1231,7 @@ window.LIBROS = [
     porQue: "Todos vendemos aunque no lo llamemos así. Para quien piensa que vender no es lo suyo.",
     asin: "8498752744",
     enlace: "https://www.amazon.es/dp/8498752744?tag=omargomezgil-21",
+    portada: "img/portadas/8498752744.webp",
   },
   {
     titulo: "La estrategia del océano azul",
@@ -1171,6 +1244,7 @@ window.LIBROS = [
     porQue: "Crear un mercado donde no hay competencia en vez de pelear por precio.",
     asin: "8416115893",
     enlace: "https://www.amazon.es/dp/8416115893?tag=omargomezgil-21",
+    portada: "img/portadas/8416115893.webp",
   },
   {
     titulo: "Hooked",
@@ -1183,6 +1257,7 @@ window.LIBROS = [
     porQue: "Cómo se diseñan los productos que usamos sin pensar. Para quien crea apps, servicios o comunidades.",
     asin: "0241184835",
     enlace: "https://www.amazon.es/dp/0241184835?tag=omargomezgil-21",
+    portada: "img/portadas/0241184835.webp",
   },
   {
     titulo: "Contagioso",
@@ -1195,6 +1270,7 @@ window.LIBROS = [
     porQue: "Por qué unas ideas se comparten y otras no. Muy útil para redes sociales.",
     asin: "8498753236",
     enlace: "https://www.amazon.es/dp/8498753236?tag=omargomezgil-21",
+    portada: "img/portadas/8498753236.webp",
   },
   {
     titulo: "El principito",
@@ -1207,6 +1283,7 @@ window.LIBROS = [
     porQue: "Lo esencial es invisible a los ojos. Léelo de adulto y otra vez con tus hijos.",
     asin: "B081NY85Z5",
     enlace: "https://www.amazon.es/dp/B081NY85Z5?tag=omargomezgil-21",
+    portada: "img/portadas/B081NY85Z5.webp",
   },
   {
     titulo: "Designing Your Life (Diseña tu vida)",
@@ -1219,6 +1296,7 @@ window.LIBROS = [
     porQue: "Dos profesores de Stanford aplican el diseño a tu vida y a tu carrera. Para cuando no sabes qué hacer a continuación.",
     asin: "1101875321",
     enlace: "https://www.amazon.es/dp/1101875321?tag=omargomezgil-21",
+    portada: "img/portadas/1101875321.webp",
   },
   {
     titulo: "Lo único (Solo una cosa)",
@@ -1231,6 +1309,7 @@ window.LIBROS = [
     porQue: "¿Cuál es la única cosa que, si la haces, vuelve todo lo demás más fácil? Una pregunta para cada lunes.",
     asin: "8403014031",
     enlace: "https://www.amazon.es/dp/8403014031?tag=omargomezgil-21",
+    portada: "img/portadas/8403014031.webp",
   },
   {
     titulo: "¡Trágate ese sapo!",
@@ -1255,6 +1334,7 @@ window.LIBROS = [
     porQue: "Cuenta 5-4-3-2-1 y actúa antes de que tu cabeza te frene. Simple y funciona.",
     asin: "8448024184",
     enlace: "https://www.amazon.es/dp/8448024184?tag=omargomezgil-21",
+    portada: "img/portadas/8448024184.webp",
   },
   {
     titulo: "Inteligencia emocional",
@@ -1267,6 +1347,7 @@ window.LIBROS = [
     porQue: "Gestionar tus emociones pesa más que el cociente intelectual. Base para liderar y para convivir.",
     asin: "8472453715",
     enlace: "https://www.amazon.es/dp/8472453715?tag=omargomezgil-21",
+    portada: "img/portadas/8472453715.webp",
   },
   {
     titulo: "Educar en el asombro",
@@ -1279,6 +1360,7 @@ window.LIBROS = [
     porQue: "Proteger la curiosidad de tus hijos en un mundo de pantallas. Escrito en España y muy claro.",
     asin: "8415577427",
     enlace: "https://www.amazon.es/dp/8415577427?tag=omargomezgil-21",
+    portada: "img/portadas/8415577427.webp",
   },
   {
     titulo: "Los 7 hábitos de las familias altamente efectivas",
@@ -1291,6 +1373,7 @@ window.LIBROS = [
     porQue: "Los 7 hábitos aplicados a casa: misión familiar, tiempo juntos y comunicación.",
     asin: "8490610282",
     enlace: "https://www.amazon.es/dp/8490610282?tag=omargomezgil-21",
+    portada: "img/portadas/8490610282.webp",
   },
   {
     titulo: "El libro tibetano de la vida y de la muerte",
@@ -1303,6 +1386,7 @@ window.LIBROS = [
     porQue: "Mirar la muerte de frente para vivir mejor. Profundo; para leer sin prisa.",
     asin: "8418714190",
     enlace: "https://www.amazon.es/dp/8418714190?tag=omargomezgil-21",
+    portada: "img/portadas/8418714190.webp",
   },
   {
     titulo: "El hombre que plantaba árboles",
@@ -1327,6 +1411,7 @@ window.LIBROS = [
     porQue: "Una fábula de una hora sobre adaptarse al cambio. Útil para compartir con un equipo.",
     asin: "8416997950",
     enlace: "https://www.amazon.es/dp/8416997950?tag=omargomezgil-21",
+    portada: "img/portadas/8416997950.webp",
   },
   {
     titulo: "El vendedor más grande del mundo",
@@ -1339,6 +1424,7 @@ window.LIBROS = [
     porQue: "Diez pergaminos sobre hábitos y persistencia. Un clásico para cualquiera que viva de vender.",
     asin: "8439706294",
     enlace: "https://www.amazon.es/dp/8439706294?tag=omargomezgil-21",
+    portada: "img/portadas/8439706294.webp",
   },
   {
     titulo: "Marketing 5.0",
@@ -1351,6 +1437,7 @@ window.LIBROS = [
     porQue: "Marketing con tecnología e IA, de la mano del padre del marketing. Para ponerte al día.",
     asin: "8418709871",
     enlace: "https://www.amazon.es/dp/8418709871?tag=omargomezgil-21",
+    portada: "img/portadas/8418709871.webp",
   },
   {
     titulo: "Crea tu segundo cerebro",
@@ -1375,5 +1462,146 @@ window.LIBROS = [
     porQue: "Un psiquiatra conversa con el Dalái Lama sobre cómo ser feliz en el día a día. Sereno y práctico.",
     asin: "8497595955",
     enlace: "https://www.amazon.es/dp/8497595955?tag=omargomezgil-21",
+    portada: "img/portadas/8497595955.webp",
+  },
+  {
+    titulo: "Diario para padres estoicos",
+    autor: "Ryan Holiday",
+    categoria: "Paternidad y familia",
+    tipos: ["Familia y crianza", "Estoicismo y disciplina"],
+    corto: false,
+    ingles: false,
+    deQueVa: "366 meditaciones sobre crianza, amor y educación de los hijos, una para cada día del año. Cada página arranca con una cita y la convierte en una idea breve para aplicar con tus hijos ese mismo día.",
+    porQue: "Una reflexión al día para ser mejor padre o madre. Estoicismo aplicado a casa: paciencia, ejemplo y presencia.",
+    asin: "8417963901",
+    enlace: "https://www.amazon.es/dp/8417963901?tag=omargomezgil-21",
+  },
+  {
+    titulo: "Las leyes del éxito",
+    autor: "Napoleon Hill",
+    categoria: "Desarrollo personal",
+    tipos: ["Hábitos y productividad", "Psicología y mente"],
+    corto: false,
+    ingles: false,
+    deQueVa: "Publicado en 1928, es el curso que Napoleon Hill escribió tras años estudiando a los empresarios de su época. Va del objetivo principal definido y la confianza en uno mismo al hábito del ahorro, la iniciativa, el autocontrol o hacer más de lo que te pagan.",
+    porQue: "El curso completo de Hill: 16 lecciones sobre propósito, hábito y autodisciplina. Es largo, así que léelo por capítulos.",
+    asin: "8411721833",
+    enlace: "https://www.amazon.es/dp/8411721833?tag=omargomezgil-21",
+    portada: "img/portadas/8411721833.webp",
+  },
+  {
+    titulo: "La actitud mental positiva",
+    autor: "Napoleon Hill y W. Clement Stone",
+    categoria: "Desarrollo personal",
+    tipos: ["Psicología y mente"],
+    corto: false,
+    ingles: false,
+    deQueVa: "Napoleon Hill lo escribió con W. Clement Stone, un empresario que levantó una gran aseguradora aplicando estas ideas. Explican qué es la actitud mental positiva, cómo motivarte a ti y a los demás, y cómo convertir un problema en una oportunidad.",
+    porQue: "Tu forma de pensar decide tus resultados, explicado con casos reales. Para los días en que todo te pesa.",
+    asin: "8425313279",
+    enlace: "https://www.amazon.es/dp/8425313279?tag=omargomezgil-21",
+    portada: "img/portadas/8425313279.webp",
+  },
+  {
+    titulo: "Las llaves del éxito",
+    autor: "Napoleon Hill",
+    categoria: "Desarrollo personal",
+    tipos: ["Hábitos y productividad", "Psicología y mente"],
+    corto: false,
+    ingles: false,
+    deQueVa: "Una recopilación de los escritos de Hill que ordena su filosofía en diecisiete principios, uno por capítulo: el propósito definido, el equipo maestro, la fe aplicada, hacer más de lo que te pagan, la iniciativa, la autodisciplina o aprender de la derrota, entre otros.",
+    porQue: "Los 17 principios de Hill explicados uno a uno. La parte más práctica de su filosofía.",
+    asin: "8441440689",
+    enlace: "https://www.amazon.es/dp/8441440689?tag=omargomezgil-21",
+    portada: "img/portadas/8441440689.webp",
+  },
+  {
+    titulo: "Más astuto que el diablo",
+    autor: "Napoleon Hill",
+    categoria: "Desarrollo personal",
+    tipos: ["Psicología y mente"],
+    corto: false,
+    ingles: false,
+    deQueVa: "Hill lo escribió en 1938, pero su familia lo guardó durante más de setenta años por miedo a la polémica. Es una entrevista imaginaria en la que el diablo confiesa cómo controla a la gente: con el miedo, la indecisión y la costumbre de ir a la deriva. Se publicó en 2011, con comentarios de Sharon Lechter.",
+    porQue: "Un diálogo imaginario sobre el miedo y la indecisión que nos frenan. Distinto a todo lo demás de Hill.",
+    asin: "1640951873",
+    enlace: "https://www.amazon.es/dp/1640951873?tag=omargomezgil-21",
+    portada: "img/portadas/1640951873.webp",
+  },
+  {
+    titulo: "Psicología de ventas",
+    autor: "Brian Tracy",
+    categoria: "Negocio y ventas",
+    tipos: ["Ventas y marketing"],
+    corto: false,
+    ingles: false,
+    deQueVa: "Brian Tracy parte de cómo se ve a sí mismo el vendedor y recorre todo el proceso de venta: fijar metas, encontrar clientes, ganarte su confianza, presentar, responder a las objeciones y cerrar, con técnicas concretas para cada fase.",
+    porQue: "El vendedor gana primero en su cabeza. Para quitarte el miedo al rechazo y ordenar tu forma de vender.",
+    asin: "B003DE1DJM",
+    enlace: "https://www.amazon.es/dp/B003DE1DJM?tag=omargomezgil-21",
+    portada: "img/portadas/B003DE1DJM.webp",
+  },
+  {
+    titulo: "Metas",
+    autor: "Brian Tracy",
+    categoria: "Desarrollo personal",
+    tipos: ["Hábitos y productividad"],
+    corto: false,
+    ingles: false,
+    deQueVa: "Brian Tracy explica cómo pasar de un deseo vago a una meta escrita, con fecha y con un plan: aclarar tus valores, elegir tu objetivo principal, detectar lo que te frena, organizar el tiempo, medir el avance y persistir hasta conseguirlo.",
+    porQue: "Un método paso a paso para fijar objetivos y cumplirlos. Para empezar el año o un proyecto nuevo.",
+    asin: "8495787598",
+    enlace: "https://www.amazon.es/dp/8495787598?tag=omargomezgil-21",
+    portada: "img/portadas/8495787598.webp",
+  },
+  {
+    titulo: "Si lo crees, lo creas",
+    autor: "Brian Tracy",
+    categoria: "Desarrollo personal",
+    tipos: ["Psicología y mente"],
+    corto: false,
+    ingles: false,
+    deQueVa: "Brian Tracy y la psicoterapeuta Christina Stein explican de dónde vienen los pensamientos negativos (la infancia, relaciones pasadas, fracasos) y cómo condicionan tus decisiones, y proponen un programa para soltar el pasado y cambiar tus creencias.",
+    porQue: "Para detectar las creencias que te frenan y cambiarlas. Práctico y con ejercicios.",
+    asin: "8466364005",
+    enlace: "https://www.amazon.es/dp/8466364005?tag=omargomezgil-21",
+    portada: "img/portadas/8466364005.webp",
+  },
+  {
+    titulo: "Espiritualizarse",
+    autor: "Rafael Domingo Oslé y Gonzalo Rodríguez-Fraile",
+    categoria: "Espiritualidad y presencia",
+    tipos: ["Espiritualidad"],
+    corto: false,
+    ingles: false,
+    deQueVa: "Nace de diez años de conversaciones entre un catedrático de Derecho y un empresario internacional. Defienden que espiritualizarse pide primero pulir el ego y después trascenderlo, y lo aplican a todo: de la vida en familia a la gestión de una empresa.",
+    porQue: "Lo estoy leyendo ahora. Dos formas de vivir, desde el ego o desde el alma, y cómo pasar de una a otra.",
+    asin: "8432168998",
+    enlace: "https://www.amazon.es/dp/8432168998?tag=omargomezgil-21",
+  },
+  {
+    titulo: "Rompe la barrera del no",
+    autor: "Chris Voss",
+    categoria: "Negocio y ventas",
+    tipos: ["Relaciones y comunicación", "Ventas y marketing"],
+    corto: false,
+    ingles: false,
+    deQueVa: "Chris Voss traslada a cualquier negociación las técnicas que usaba con secuestradores: escuchar de verdad, repetir las últimas palabras del otro, poner nombre a sus emociones, hacer preguntas abiertas que le hagan pensar y buscar un «no» antes que un «sí» forzado.",
+    porQue: "Un exnegociador del FBI enseña a negociar con empatía táctica. Sirve en ventas, con proveedores y hasta con tus hijos.",
+    asin: "8416029741",
+    enlace: "https://www.amazon.es/dp/8416029741?tag=omargomezgil-21",
+    portada: "img/portadas/8416029741.webp",
+  },
+  {
+    titulo: "Pre-suasión",
+    autor: "Robert B. Cialdini",
+    categoria: "Negocio y ventas",
+    tipos: ["Psicología y mente", "Ventas y marketing"],
+    corto: false,
+    ingles: false,
+    deQueVa: "Robert Cialdini estudia lo que pasa justo antes de lanzar un mensaje: cómo aquello en lo que alguien se fija en ese momento (una imagen, una pregunta, una palabra) le predispone a aceptar lo que viene después, y cómo usarlo sin manipular.",
+    porQue: "La continuación de Influencia: lo que pasa antes de tu mensaje decide si te dicen que sí.",
+    asin: "8416029660",
+    enlace: "https://www.amazon.es/dp/8416029660?tag=omargomezgil-21",
   },
 ];
