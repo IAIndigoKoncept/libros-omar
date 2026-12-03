@@ -278,7 +278,7 @@
   }
   function irALista(forzar) {
     // La barra es «sticky»: se mide desde la sección anterior, que no se mueve.
-    var ancla = $("#empieza");
+    var ancla = $("#resumen");
     var y = ancla.offsetTop + ancla.offsetHeight - cab.offsetHeight;
     if (forzar || window.scrollY > y) window.scrollTo({ top: y, behavior: reducido ? "auto" : "smooth" });
   }
