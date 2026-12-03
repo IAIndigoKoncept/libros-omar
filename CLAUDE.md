@@ -81,6 +81,8 @@ Regla de Omar: las portadas salen de **Open Library**, o de una foto que haga é
 
 Para cambiar una foto, sustituye el archivo conservando su nombre: `python3 herramientas/imagen.py foto ruta/a/la/foto.jpg img/omar-libros.webp`. Si la foto nueva tiene otra proporción, actualiza el `width` y el `height` de su etiqueta `<img>` en `index.html`; el script te dice los valores. Para `compartir.jpg`, recórtala a 1200 × 630 y guárdala como JPG.
 
+**Después de cambiar una foto, sube el número `?v=` de esa imagen en `index.html`** (por ejemplo, de `?v=2` a `?v=3`). Las fotos se guardan 7 días en la caché del navegador y, si no, quien ya visitó la web sigue viendo la antigua.
+
 **Si Omar te manda una foto en el chat y no puedes guardarla como archivo**, pídele que la suba aquí: https://github.com/IAIndigoKoncept/libros-omar/upload/main/fotos-nuevas
 Tiene que arrastrar la foto y pulsar el botón verde **«Commit changes»**. Después la tendrás en `fotos-nuevas/`: úsala y borra esa carpeta cuando acabes. Esa carpeta no se publica en la web.
 
