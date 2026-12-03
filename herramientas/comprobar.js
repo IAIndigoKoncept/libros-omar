@@ -53,7 +53,7 @@ if (!html.includes(aviso)) errores.push("index.html: falta el aviso de afiliado 
 if (/id="aviso-afiliado"[^>]*hidden/.test(html)) errores.push("index.html: el aviso de afiliado está oculto (quita «hidden»)");
 if (!/id="ficha-amazon"[^>]*rel="sponsored nofollow noopener"/.test(html)) errores.push('index.html: el botón de Amazon tiene que llevar rel="sponsored nofollow noopener"');
 (html.match(/src="(img\/[^"]+)"/g) || []).forEach((m) => {
-  const f = m.slice(5, -1);
+  const f = m.slice(5, -1).split("?")[0]; // sin el ?v= que fuerza a recargar la foto
   if (!fs.existsSync(path.join(raiz, f))) errores.push(`index.html: no existe la imagen ${f}`);
 });
 
