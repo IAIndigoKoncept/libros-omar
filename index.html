@@ -51,20 +51,6 @@
         <p class="hud">Recomendaciones</p>
         <h1 class="display portada__titulo">Más de 100 libros que te recomiendo.</h1>
         <p class="portada__intro">He leído un montón de libros y sigo leyendo y aprendiendo constantemente. Estos son los que más me han aportado en la empresa, en casa y por dentro, de más a menos imprescindible. Toca cualquiera y te cuento de qué va y por qué deberías leértelo.</p>
-        <dl class="cifras">
-          <div><dt class="hud">Libros</dt><dd class="display" id="num-libros">111</dd></div>
-          <div><dt class="hud">Tipos</dt><dd class="display" id="num-tipos">15</dd></div>
-          <div class="cifras__leidos">
-            <dt class="hud">Has leído</dt>
-            <dd class="display"><span id="num-leidos">0</span><small>/<span id="num-total">111</span></small></dd>
-            <dd class="progreso" aria-hidden="true"><span id="barra-leidos"></span></dd>
-          </div>
-        </dl>
-        <p class="hud portada__pista">Marca los que ya has leído y lleva la cuenta</p>
-        <div class="portada__botones">
-          <a class="boton boton--claro" href="#empieza">¿Por dónde empiezo?</a>
-          <a class="boton boton--borde" href="#libros">Ver la lista</a>
-        </div>
       </div>
       <figure class="portada__foto">
         <img src="img/omar-libros.webp" width="900" height="1350" alt="Omar Gómez Gil con sus libros" fetchpriority="high">
@@ -85,6 +71,25 @@
           <div class="situaciones" id="situaciones"></div>
           <div class="eleccion" id="eleccion" aria-live="polite"></div>
         </div>
+      </div>
+    </section>
+
+    <!-- Cifras y acceso a la lista -->
+    <section class="resumen px" id="resumen" aria-label="Tu lectura">
+      <div>
+        <dl class="cifras">
+          <div><dt class="hud">Libros</dt><dd class="display" id="num-libros">111</dd></div>
+          <div><dt class="hud">Tipos</dt><dd class="display" id="num-tipos">15</dd></div>
+          <div class="cifras__leidos">
+            <dt class="hud">Has leído</dt>
+            <dd class="display"><span id="num-leidos">0</span><small>/<span id="num-total">111</span></small></dd>
+            <dd class="progreso" aria-hidden="true"><span id="barra-leidos"></span></dd>
+          </div>
+        </dl>
+        <p class="hud portada__pista">Marca los que ya has leído y lleva la cuenta</p>
+      </div>
+      <div class="portada__botones">
+        <a class="boton boton--claro" href="#libros">Ver la lista</a>
       </div>
     </section>
 
