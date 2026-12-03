@@ -140,8 +140,14 @@ ul { margin: 0; padding: 0; list-style: none; }
   .portada__foto { aspect-ratio: 4 / 5.6; }
 }
 
+/* ---------- Cifras (debajo de «¿Por dónde empiezo?») ---------- */
+.resumen { display: grid; gap: 28px; padding-block: 48px; border-bottom: 1px solid var(--linea); }
+.resumen .cifras { margin-top: 0; padding-top: 0; border-top: 0; max-width: none; }
+.resumen .portada__botones { margin-top: 0; }
+@media (min-width: 900px) { .resumen { grid-template-columns: 1fr auto; align-items: end; } }
+
 /* ---------- ¿Por dónde empiezo? ---------- */
-.empieza { padding-block: 80px; background: var(--tarjeta); border-block: 1px solid var(--linea); }
+.empieza { padding-block: 80px; background: var(--tarjeta); border-top: 1px solid var(--linea); }
 .empieza__titulo { margin-top: 16px; font-size: clamp(36px, 5.5vw, 72px); max-width: 18ch; text-wrap: balance; }
 .pestanas { display: inline-flex; margin-top: 36px; border: 1px solid var(--linea); }
 .pestana { height: 46px; padding: 0 22px; font-size: 14px; font-weight: 500; color: var(--apagado); transition: background-color .25s, color .25s; }
