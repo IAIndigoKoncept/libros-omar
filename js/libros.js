@@ -10,7 +10,7 @@ window.AJUSTES = {
   amazonDominio: "www.amazon.es",
 
   // Botones «Mi libro» y «Comprarlo en Amazon» del libro de Omar (con su tag).
-  enlaceLibro: "https://www.amazon.es/dp/B0HSG9CWDY?tag=omargomezgil-21",
+  enlaceLibro: "https://omar-gomez-gil-story.lovable.app/#libro-form",
 
   // Página de reserva de la «Sesión Punto de Cambio».
   // Vacío = los botones de la sesión no aparecen.
@@ -190,19 +190,6 @@ window.LIBROS = [
     asin: "8433030477",
     enlace: "https://www.amazon.es/dp/8433030477?tag=omargomezgil-21",
     portada: "img/portadas/8433030477.webp",
-  },
-  {
-    titulo: "Si tú cambias, todo cambia",
-    autor: "Omar Gómez Gil",
-    categoria: "Desarrollo personal",
-    tipos: ["Psicología y mente", "Hábitos y productividad", "Propósito e ikigai"],
-    corto: true,
-    ingles: false,
-    deQueVa: "Omar cuenta su historia sin adornos, de emprender en Londres, Ibiza y Madrid a parar y empezar de cero, y comparte las herramientas que le sirvieron, ordenadas en cuatro pilares: Despierta, Alinéate, Construye y Contribuye. Cierra con ejercicios concretos, entre ellos un reto de 90 días.",
-    porQue: "Es mi libro. Lo escribí para quien está cansado de prometerse cosas y fallarse: mi historia sin adornos y lo que de verdad me sirvió para empezar de cero.",
-    asin: "B0HSG9CWDY",
-    enlace: "https://www.amazon.es/dp/B0HSG9CWDY?tag=omargomezgil-21",
-    portada: "img/portadas/B0HSG9CWDY.webp",
   },
   {
     titulo: "Ikigai Celebrities",
