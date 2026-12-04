@@ -12,6 +12,10 @@ window.AJUSTES = {
   // Botones «Mi libro» y «Comprarlo en Amazon» del libro de Omar (con su tag).
   enlaceLibro: "https://omar-gomez-gil-story.lovable.app/#libro-form",
 
+  // Dirección a la que se mandan los que se apuntan a la lista de espera
+  // del libro (la da Lovable). Vacío = el botón lleva al formulario de su web.
+  listaEspera: "https://omar-gomez-gil-story.lovable.app/api/public/lista-espera",
+
   // Página de reserva de la «Sesión Punto de Cambio».
   // Vacío = los botones de la sesión no aparecen.
   enlaceSesion: "",

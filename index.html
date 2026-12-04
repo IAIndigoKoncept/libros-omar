@@ -39,7 +39,7 @@
           <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
           <span class="mi-lista-btn__txt">Mi lista</span> <span id="num-guardados">0</span>
         </button>
-        <a class="hud pastilla" data-enlace="libro" href="https://omar-gomez-gil-story.lovable.app/#libro-form">Mi libro</a>
+        <a class="hud pastilla pastilla--amarilla" href="#mi-libro">Mi libro<span class="pastilla__extra"> · Lista de espera</span></a>
       </div>
     </div>
   </header>
@@ -48,13 +48,36 @@
     <!-- Portada -->
     <section class="portada px" id="top">
       <div class="portada__texto">
-        <p class="hud">Recomendaciones</p>
-        <h1 class="display portada__titulo">Más de 100 libros que te recomiendo.</h1>
-        <p class="portada__intro">He leído un montón de libros y sigo leyendo y aprendiendo constantemente. Estos son los que más me han aportado en la empresa, en casa y por dentro, de más a menos imprescindible. Toca cualquiera y te cuento de qué va y por qué deberías leértelo.</p>
+        <p class="hud">Recomendaciones de Omar Gómez Gil</p>
+        <h1 class="display portada__titulo">Más de 100 libros que me han cambiado la vida.</h1>
       </div>
-      <figure class="portada__foto">
-        <img src="img/omar-libros.webp?v=2" width="900" height="1350" alt="Omar Gómez Gil" fetchpriority="high">
-      </figure>
+      <div class="portada__resto">
+        <p class="portada__intro">Llevo leyendo sin parar desde 2020. Estos son los que más me han aportado en la empresa, en casa y por dentro. Dime qué estás viviendo y te digo por cuáles empezar. Y al final, el mío.</p>
+        <div class="portada__botones">
+          <a class="boton boton--claro" href="#empieza">Dime qué estás viviendo</a>
+          <a class="boton boton--borde" href="#libros">Ver los 100 libros</a>
+        </div>
+      </div>
+
+      <aside class="lanza" id="mi-libro" aria-labelledby="lanza-titulo">
+        <img class="lanza__fondo" src="img/omar-libros.webp?v=2" width="900" height="1350" alt="" fetchpriority="high">
+        <div class="lanza__dentro">
+          <p class="hud lanza__aviso"><span class="punto punto--amarillo"></span> Mi libro · Sale en pocos días</p>
+          <div class="lanza__libro" aria-hidden="true">
+            <div class="mio__objeto"><img src="img/portada-si-tu-cambias.webp?v=2" width="600" height="900" alt=""></div>
+          </div>
+          <h2 class="display lanza__titulo" id="lanza-titulo">Si tú cambias, <em>todo cambia.</em></h2>
+          <p class="lanza__texto">Mi libro sale en pocos días. Apúntate a la lista de espera y te aviso el primero.</p>
+          <form class="espera" data-origen="portada" novalidate>
+            <label class="sr" for="espera-nombre-portada">Tu nombre</label>
+            <input class="espera__campo" id="espera-nombre-portada" name="nombre" type="text" placeholder="Tu nombre" autocomplete="given-name" required>
+            <label class="sr" for="espera-email-portada">Tu email</label>
+            <input class="espera__campo" id="espera-email-portada" name="email" type="email" placeholder="Tu email" autocomplete="email" inputmode="email" required>
+            <button class="boton boton--amarillo espera__boton" type="submit">Apuntarme a la lista de espera</button>
+            <p class="espera__msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </aside>
     </section>
 
     <!-- ¿Por dónde empiezo? -->
@@ -63,8 +86,8 @@
         <p class="hud">¿Por dónde empiezo?</p>
         <h2 class="display empieza__titulo" id="empieza-titulo">Son muchos libros. Dime qué estás viviendo.</h2>
         <div class="pestanas" role="tablist" aria-label="Para quién es el libro">
-          <button type="button" role="tab" class="pestana" id="tab-ti" aria-selected="true" aria-controls="panel-caminos" data-modo="paraTi">Para ti</button>
-          <button type="button" role="tab" class="pestana" id="tab-regalo" aria-selected="false" aria-controls="panel-caminos" data-modo="paraRegalar">Para regalar</button>
+          <button type="button" role="tab" class="pestana" id="tab-ti" aria-selected="true" aria-controls="panel-caminos" data-modo="paraTi">Es para mí</button>
+          <button type="button" role="tab" class="pestana" id="tab-regalo" aria-selected="false" aria-controls="panel-caminos" data-modo="paraRegalar">Es para regalar</button>
         </div>
         <div id="panel-caminos" role="tabpanel" aria-labelledby="tab-ti">
           <p class="empieza__ayuda" id="empieza-ayuda">Elige lo que más se parezca a tu momento y te digo mis tres.</p>
@@ -127,20 +150,25 @@
     <div id="libros" class="libros" tabindex="-1"></div>
 
     <!-- El libro de Omar -->
-    <section class="mio">
+    <section class="mio" id="mi-libro-final">
       <div class="px mio__fila">
         <div class="mio__libro" aria-hidden="true">
           <div class="mio__objeto"><img src="img/portada-si-tu-cambias.webp?v=2" width="600" height="900" alt="" loading="lazy"></div>
         </div>
         <div class="mio__texto">
-          <p class="hud hud--senal"><span class="punto"></span> Mi libro · Muy pronto</p>
+          <p class="hud lanza__aviso"><span class="punto punto--amarillo"></span> Mi libro · Sale en pocos días</p>
           <h2 class="display mio__titulo">Y el que he escrito yo.</h2>
           <p class="display mio__nombre"><em>Si tú cambias, todo cambia.</em></p>
-          <p class="mio__intro">Sale muy pronto. Mi historia sin adornos y las herramientas que me sirvieron para empezar de cero, en cuatro pilares: Despierta, Alinéate, Construye y Contribuye. Apúntate y te aviso el primero.</p>
-          <div class="mio__botones">
-            <a class="boton boton--claro" data-enlace="libro" href="https://omar-gomez-gil-story.lovable.app/#libro-form">Avisarme el primero</a>
-            <a class="boton boton--borde" data-enlace="sesion" href="#" hidden>Reservar la Sesión Punto de Cambio</a>
-          </div>
+          <p class="mio__intro">Mi historia sin adornos y las herramientas que me sirvieron para empezar de cero, en cuatro pilares: Despierta, Alinéate, Construye y Contribuye. Sale en pocos días: apúntate a la lista de espera y te aviso el primero.</p>
+          <form class="espera" data-origen="final" novalidate>
+            <label class="sr" for="espera-nombre-final">Tu nombre</label>
+            <input class="espera__campo" id="espera-nombre-final" name="nombre" type="text" placeholder="Tu nombre" autocomplete="given-name" required>
+            <label class="sr" for="espera-email-final">Tu email</label>
+            <input class="espera__campo" id="espera-email-final" name="email" type="email" placeholder="Tu email" autocomplete="email" inputmode="email" required>
+            <button class="boton boton--amarillo espera__boton" type="submit">Apuntarme a la lista de espera</button>
+            <p class="espera__msg" role="status" aria-live="polite"></p>
+          </form>
+          <div class="mio__botones"><a class="boton boton--borde" data-enlace="sesion" href="#" hidden>Reservar la Sesión Punto de Cambio</a></div>
         </div>
       </div>
     </section>

@@ -559,6 +559,47 @@
   pintarSituaciones();
   requestAnimationFrame(flechas);
 
+
+  /* ---------- Lista de espera del libro de Omar ---------- */
+  // Si AJUSTES.listaEspera tiene la dirección del formulario de Lovable,
+  // la persona se apunta aquí mismo. Si está vacía, la mandamos al formulario de su web.
+  var EMAIL_OK = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  $$(".espera").forEach(function (f) {
+    var msg = f.querySelector(".espera__msg");
+    var boton = f.querySelector(".espera__boton");
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var nombre = f.nombre.value.trim(), email = f.email.value.trim();
+      f.nombre.setAttribute("aria-invalid", String(!nombre));
+      f.email.setAttribute("aria-invalid", String(!EMAIL_OK.test(email)));
+      msg.className = "espera__msg";
+      if (!nombre) { msg.textContent = "Dime tu nombre."; msg.classList.add("mal"); f.nombre.focus(); return; }
+      if (!EMAIL_OK.test(email)) { msg.textContent = "Revisa el email, parece que falta algo."; msg.classList.add("mal"); f.email.focus(); return; }
+      if (!A.listaEspera) {
+        // Plan B: su formulario de siempre
+        window.open(A.enlaceLibro || "https://omar-gomez-gil-story.lovable.app/#libro-form", "_blank", "noopener");
+        return;
+      }
+      boton.disabled = true; boton.textContent = "Apuntándote…";
+      fetch(A.listaEspera, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ nombre: nombre, email: email, origen: "libros-" + (f.dataset.origen || "web") })
+      }).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add("hecho");
+        msg.textContent = "¡Hecho, " + nombre.split(" ")[0] + "! Te aviso el primero cuando salga.";
+        msg.classList.add("ok");
+        try { localStorage.setItem("omar-lista-espera", "1"); } catch (x) {}
+      }).catch(function () {
+        msg.textContent = "No se ha podido enviar. Prueba otra vez en un momento.";
+        msg.classList.add("mal");
+      }).then(function () {
+        boton.disabled = false; boton.textContent = "Apuntarme a la lista de espera";
+      });
+    });
+  });
+
   var m = /^#libro-(.+)$/.exec(decodeURIComponent(location.hash));
   if (m) {
     var buscado = /^\d+$/.test(m[1]) ? LIBROS[+m[1] - 1] : LIBROS.filter(function (l) { return l.slug === m[1]; })[0];
