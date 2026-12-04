@@ -575,6 +575,9 @@
       msg.className = "espera__msg";
       if (!nombre) { msg.textContent = "Dime tu nombre."; msg.classList.add("mal"); f.nombre.focus(); return; }
       if (!EMAIL_OK.test(email)) { msg.textContent = "Revisa el email, parece que falta algo."; msg.classList.add("mal"); f.email.focus(); return; }
+      var casilla = f.querySelector('[name="consiento"]');
+      casilla.closest(".espera__consiento").classList.toggle("mal", !casilla.checked);
+      if (!casilla.checked) { msg.textContent = "Marca la casilla para poder avisarte."; msg.classList.add("mal"); casilla.focus(); return; }
       if (!A.listaEspera) {
         // Plan B: su formulario de siempre
         window.open(A.enlaceLibro || "https://omar-gomez-gil-story.lovable.app/#libro-form", "_blank", "noopener");
