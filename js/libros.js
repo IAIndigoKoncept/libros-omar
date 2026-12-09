@@ -1669,4 +1669,16 @@ window.LIBROS = [
     asin: "8416029660",
     enlace: "https://www.amazon.es/dp/8416029660?tag=omargomezgil-21",
   },
+  {
+    titulo: "Gente tóxica",
+    autor: "Bernardo Stamateas",
+    categoria: "Desarrollo personal",
+    tipos: ["Relaciones y comunicación", "Psicología y mente"],
+    corto: false,
+    ingles: false,
+    deQueVa: "Stamateas describe los perfiles de personas que nos complican la vida (el envidioso, el manipulador, el quejoso, el jefe autoritario, el mentiroso…) y explica cómo reconocerlos, cómo protegerte y cómo ponerles límites sin dejar que te arruinen los sueños.",
+    porQue: "Para aprender a detectar a quien te resta y a ponerle límites. Muy fácil de leer y lo aplicas al día siguiente, en casa y en el trabajo.",
+    asin: "8413147913",
+    enlace: "https://www.amazon.es/dp/8413147913?tag=omargomezgil-21",
+  },
 ];
